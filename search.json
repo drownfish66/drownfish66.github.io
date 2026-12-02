@@ -1,1 +1,1 @@
-[{"title":"Hello World","url":"/2024/01/01/hello-world/","content":"欢迎来到我的博客！这是用 Hexo 搭建的第一篇文章。\n怎么写新文章打开终端，进入博客目录，运行：\nhexo new &quot;文章标题&quot;\n\n就会在 source/_posts/ 下生成一个新的 .md 文件，用 Markdown 写正文即可。\n本地预览hexo s\n\n然后浏览器打开 http://localhost:4000 就能看到。\n\n这是我按教程搭好的测试文章，删掉它也行，直接写你自己的内容吧。\n\n","tags":["随笔"]}]
+[{"title":"Hello World","url":"/2024/01/01/hello-world/","content":"hello friends\n","tags":["随笔"]}]
