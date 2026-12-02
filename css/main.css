@@ -1428,7 +1428,7 @@ pre code {
     vertical-align: middle;
   }
   .links-of-author a::before {
-    background: #ffbe30;
+    background: #7c9cff;
     display: inline-block;
     margin-right: 3px;
     transform: translateY(-2px);
@@ -3117,40 +3117,62 @@ blockquote {
   color: #e8d3db;
 }
 .home-typing {
-  text-align: center;
-  padding: 42px 0 16px;
+  padding: 40px 0 16px;
   margin-bottom: 18px;
 }
-.typing-line {
-  display: inline-block;
-  overflow: hidden;
-  white-space: nowrap;
-  vertical-align: bottom;
+.typing-wrap {
+  display: block;
+  width: 23ch;
+  margin: 0 auto;
+  text-align: left;
   font-family: "Fira Code", "Cascadia Code", Consolas, "Courier New", monospace;
   font-size: 32px;
   font-weight: 600;
   color: #c04a76;
-  border-right: 3px solid #c04a76;
-  width: 0;
-  animation: typing 2.4s steps(23, end) 0.3s forwards, caret 0.8s step-end 0.3s infinite;
 }
-[data-theme="dark"] .typing-line {
+.typing-wrap--second {
+  width: 19ch;
+  font-size: 21px;
+  font-weight: 500;
+  margin-top: 14px;
+}
+.typing-line {
+  display: block;
+  overflow: hidden;
+  white-space: nowrap;
+  width: 0;
+}
+.typing-line--first {
+  animation: typing-1 2.4s steps(23, end) 0.3s forwards;
+}
+.typing-line--second {
+  border-right: 2px solid currentColor;
+  animation: typing-2 2s steps(19, end) 2.9s forwards, caret 0.8s step-end 2.9s infinite;
+}
+[data-theme="dark"] .typing-wrap {
   color: #f0a6c0;
-  border-right-color: #f0a6c0;
 }
 @media (max-width: 767px) {
   .home-typing {
-    padding: 16px 0 4px;
-    margin-bottom: 8px;
+    padding: 18px 0 6px;
+    margin-bottom: 10px;
   }
-  .typing-line {
+  .typing-wrap {
     font-size: 19px;
-    border-right-width: 2px;
+  }
+  .typing-wrap--second {
+    font-size: 13px;
+    margin-top: 8px;
   }
 }
-@keyframes typing {
+@keyframes typing-1 {
   to {
     width: 23ch;
+  }
+}
+@keyframes typing-2 {
+  to {
+    width: 19ch;
   }
 }
 @keyframes caret {
